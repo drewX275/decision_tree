@@ -32,7 +32,7 @@ age = {'Young': 0, 'Prepresbyopic': 1, 'Presbyopic': 2}
 spectacle = {'Myope': 0, 'Hypermetrope': 1}
 astigmatism = {'No': 0, 'Yes': 1}
 tear = {'Reduced': 0, 'Normal': 1}
-recommended = {'No': 1, 'Yes': 0}
+recommended = {'No': 0, 'Yes': 1}
 
 for instance in db:
     X.append([age[instance[0]], spectacle[instance[1]], astigmatism[instance[2]], tear[instance[3]]])
